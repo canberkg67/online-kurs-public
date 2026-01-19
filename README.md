@@ -3,7 +3,7 @@
 Proje bir online kurs projesidir.Burada örnek olarak bir İngilizce kursu ele alınmıştır.Uygulamada bir dersin veya kursun dersleri ile materyalleri online olarak eklenebilmektedir.Sadece kayıtlı olan kursiyerler bunları görüp çalışabilmektedir.Sistemdeki herkesin birbirine mesaj atabilme imkanı olması sayesinde kursiyerler birbirinden yardım alabilmekte ve admine de soru yöneltebilmektedirler.
 
 **Önemli:**
-Bu repo,esas private reponun keyleri içermeyen public halidir.Auth ve database işlemlerinin gerçekleşmesi için .env dosyasında gerekli key ve yolu eklemeniz gerekmektedir.
+Bu repo,esas private reponun keyleri içermeyen public halidir.Auth ve database işlemlerinin gerçekleşmesi için .env dosyasında gerekli keyi eklemeniz gerekmektedir.
 
 **Kullanılan Teknolojiler:**
 NextJS, ShadCN, AuthJS Credentials Provider, Prisma, SQLite
@@ -15,7 +15,7 @@ NextJS, ShadCN, AuthJS Credentials Provider, Prisma, SQLite
 **Kurulum:**
 - npm install ile gerekli node_modules klasörünü yükleyin.
 - npx prisma generate deyin. Aksi taktirde prisma işlemleri ve dolayısıyla giriş-veritabanı işlemi yapılamaz.
-- env.example dosyasını .env haline çevirin. DATABASE_URL'ye .db uzantılı dosyanın olduğu yolu "file:" ile başlayıp ekleyin.Kod SQLite+Prisma'ya göre yazılmıştır.AUTH_SECRET kısmına ise auth işlemlerinin gerçekleşmesi için gerekli olan generated key'inizi ekleyin.
+- env.example dosyasını .env haline çevirin.Kod SQLite+Prisma'ya göre yazılmıştır.AUTH_SECRET kısmına auth işlemlerinin gerçekleşmesi için gerekli olan generated key'inizi ekleyin.Aksi taktirde giriş ve kayıt işlemleri yapılamaz.
 - npm run dev ile geliştirme sunucusu açabilirsiniz.
 - Giriş yapan kullanıcı yukarıdaki admin hesabı ise admin dashboardına,user rolünde ise profile yönlendirilmektedir.
 - Ders ekleme ve düzenleme,kullanıcı silme admine has işlevlerdir.Kullanıcılar profillerinden butona tıklayarak derslere gidebilir,mesaj atabilir,bilgilerini değiştirebilirler. Derslerin rotası /dersler.
