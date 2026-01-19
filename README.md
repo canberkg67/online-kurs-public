@@ -16,5 +16,5 @@ NextJS, ShadCN, AuthJS Credentials Provider, Prisma, SQLite
 - Giriş yapan kullanıcı yukarıdaki admin hesabı ise admin dashboardına,user rolünde ise profile yönlendirilmektedir.
 - Ders ekleme ve düzenleme,kullanıcı silme admine has işlevlerdir.Kullanıcılar profillerinden butona tıklayarak derslere gidebilir,mesaj atabilir,bilgilerini değiştirebilirler. Derslerin rotası /dersler.
 - İki kullanıcı arasındaki mesajların geçmişi sekmelerce tutulduğu gibi,gelen ve giden son üç mesaj da altta görülebilmektedir.Mesajlar temizlenebilmektedir.
-- env.example dosyasını .env haline çevirin. DATABASE_URL'ye .db uzantılı dosyasının olduğu yolu "file:" ile başlayıp ekleyin.AUTH_SECRET kısmına ise auth işlemlerinin gerçekleşmesi için gerekli olan generated key'inizi ekleyin.
+- env.example dosyasını .env haline çevirin. DATABASE_URL'ye .db uzantılı dosyanın olduğu yolu "file:" ile başlayıp ekleyin.Kod SQLite+Prisma'ya göre yazılmıştır.AUTH_SECRET kısmına ise auth işlemlerinin gerçekleşmesi için gerekli olan generated key'inizi ekleyin.
 
