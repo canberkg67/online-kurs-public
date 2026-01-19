@@ -1,6 +1,8 @@
 # Online Kurs Projesi
 **Proje Açıklaması:**
 Proje bir online kurs projesidir.Burada örnek olarak bir İngilizce kursu ele alınmıştır.Uygulamada bir dersin veya kursun dersleri ile materyalleri online olarak eklenebilmektedir.Sadece kayıtlı olan kursiyerler bunları görüp çalışabilmektedir.Sistemdeki herkesin birbirine mesaj atabilme imkanı olması sayesinde kursiyerler birbirinden yardım alabilmekte ve admine de soru yöneltebilmektedirler.
+
+**Önemli:**
 Bu repo,esas private reponun keyleri içermeyen public halidir.Auth ve database işlemlerinin gerçekleşmesi için .env dosyasında gerekli key ve yolu eklemeniz gerekmektedir.
 
 **Kullanılan Teknolojiler:**
